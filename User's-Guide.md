@@ -1,6 +1,6 @@
 ### ECS Basics
 
-The focus of this tutorials is ECS semantics.
+The focus of this tutorial is ECS semantics.
 You can follow along with this tutorial in GHCI.
 To do so, clone this repo, run `stack repl`, and paste the following code into the GHCI prompt:
 ```haskell
